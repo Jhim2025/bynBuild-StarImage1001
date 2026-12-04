@@ -1,0 +1,25 @@
+name: jhim_stars_image
+description: "jhim-stars-image: توليد الصور وتعديلها بالبرومبت على الهاتف مباشرة."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.2.2
+  http_parser: ^4.0.2
+  file_selector: ^1.0.3
+  path_provider: ^2.1.4
+  flutter_secure_storage: ^9.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
